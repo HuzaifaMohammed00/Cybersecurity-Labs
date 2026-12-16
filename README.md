@@ -1,52 +1,28 @@
-# Cybersecurity-Labs
-This repo contains all my cybersecurity-labs and hands-on project in this felds.
 # Cybersecurity Labs
-A personal collection of hands-on cybersecurity practice — CTF write-ups, notes from learning platforms, and small experimental scripts, built while working toward becoming a cybersecurity analyst.
 
-## What's in here
+A personal learning notebook for cybersecurity practice, challenge write-ups, and small technical experiments. The repository is organized around hands-on work completed in authorized training environments.
 
-This repo is a working lab notebook, not a single polished project. It's organized into three main areas:
+## Repository contents
 
-### 🚩 CTF Write-ups
-Solutions and walkthroughs from Capture The Flag competitions and challenges (e.g. picoCTF, qualifier events). Each write-up covers the approach, tools used, and key takeaways — not just the final flag.
+- [`CTF-writes-up/`](CTF-writes-up/) — challenge and training write-ups, including picoCTF and TryHackMe material.
+- [`Cybersecurity-Labs/`](Cybersecurity-Labs/) — standalone experiments and practice projects, including log triage, networking, cryptography, and scanner exercises.
 
-### 📘 TryHackMe & picoCTF Notes
-Structured notes from rooms and challenges completed on TryHackMe and picoCTF — summarizing concepts learned (networking, web exploitation, session hijacking, etc.) rather than just raw answers.
+Folder names reflect the current repository layout; individual projects may have their own setup instructions.
 
-### 🧪 Scripts & Experiments
-Small, standalone scripts and mini-experiments used for practice — things like exploring SQL injection payloads, testing broken access control with Burp Suite, or trying out a new tool for the first time. These are exploratory, not full projects.
+## Tools and topics
 
-## Suggested structure
+The labs cover Python, Linux, networking, web security, digital forensics, and log analysis. Tools used across the collection include Burp Suite, Wireshark, Tshark, Docker, and Kali Linux.
 
-```
-cybersecurity-labs/
-├── ctf-writeups/
-│   └── <event-name>/
-|  └──tryhackme-rooms
-|    └──picoctf-challenges 
-│   └── <room-or-challenge-name>/
-├── scripts-experiments/
-│   └── <short-script-name>/
-└── README.md
-```
+## Working with a lab
 
-Each subfolder gets its own short `README.md` or notes file explaining what it covers.
+1. Open the relevant project or write-up directory.
+2. Read its local README or notes before running any code.
+3. Install only the dependencies listed for that project and use an isolated environment where practical.
 
-## Tools & environments used
+## Responsible use
 
-- Kali Linux (VMware Workstation)
-- Burp Suite
-- Python
-- Flask (for testing against self-built vulnerable apps)
-- Docker
-- Wireshark
-- Tshark
-- Feroxbuster
-
-## Related projects
-
-Larger, standalone projects (e.g. full applications) live in their own dedicated repositories rather than here, to keep each one focused and easy to evaluate on its own. Check my [GitHub profile](https://github.com/HuzaifaMohammed00) for those.
+These materials are for education and authorized practice only. Use techniques and tools only on systems you own or have explicit permission to test. Respect the rules and disclosure policies of each training platform.
 
 ## About
 
-Maintained by **Huzaifa** — learning cybersecurity with the long-term goal of contributing to building stronger cybersecurity capabilities back home in Sudan.
+Maintained by Huzaifa Mohammed as part of my ongoing cybersecurity studies.
